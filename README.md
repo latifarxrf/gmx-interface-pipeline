@@ -2,6 +2,7 @@
 
 Reproducible Python pipeline for automated extraction, distribution-aware statistical aggregation, and publication-grade visualization of multi-replica GROMACS `.xvg` trajectories at molecule–oxide interfaces.
 
+[![CI](https://github.com/latifarxrf/gmx-interface-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/latifarxrf/gmx-interface-pipeline/actions/workflows/ci.yml)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Stack](https://img.shields.io/badge/Stack-NumPy%20%7C%20Pandas%20%7C%20Matplotlib-0072B2)
 ![License: MIT](https://img.shields.io/badge/License-MIT-009E73)
